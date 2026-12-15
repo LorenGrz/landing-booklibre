@@ -8,7 +8,7 @@ import Nav from '../components/Nav';
 import Stack from '../components/Stack';
 
 // The page as screens (layout-v4.md): hero, the book page, features (2), the databases (the moment),
-// the stack, questions, then the close and the footer in one screen.
+// questions, the stack (the last section, its real marks), then the close and the footer in one screen.
 export default function Home() {
   return (
     <>
@@ -18,8 +18,8 @@ export default function Home() {
         <BookSection />
         <Features />
         <DataSection />
-        <Stack />
         <Faq />
+        <Stack />
       </main>
       <Closing />
     </>

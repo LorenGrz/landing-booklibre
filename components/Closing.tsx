@@ -54,7 +54,7 @@ export default function Closing() {
               <h3>Proyecto</h3>
               <ul>
                 <li>
-                  <a href="#preguntas">Preguntas</a>
+                  <a href="#faq">Preguntas</a>
                 </li>
                 <li>
                   <a href={EMAIL_HREF}>{EMAIL_LABEL}</a>

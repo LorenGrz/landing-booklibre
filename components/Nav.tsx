@@ -5,8 +5,8 @@ export const NAV = [
   { href: '#libro', label: 'Ficha' },
   { href: '#funciones', label: 'Funciones' },
   { href: '#datos', label: 'Datos' },
+  { href: '#faq', label: 'Preguntas' },
   { href: '#stack', label: 'Stack' },
-  { href: '#preguntas', label: 'Preguntas' },
 ] as const;
 
 export function Arrow() {
