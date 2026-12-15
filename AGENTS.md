@@ -41,7 +41,9 @@ The page was redesigned with the `design-taste-frontend` skill (tasteskill 2.5.1
   and its colours (`#181210` ground, `#251e1c` surface, `#ede0dc` ink, `#ba880f` gold) through
   `start.mjs brand`.
 - **Screens:** hero (the catalogue screenshot), `#libro` (the book page screenshot), `#funciones` (2x2, two
-  screens), `#datos` (lanes diagram), `#stack` (12 real tool icons), `#preguntas`, `footer.closing`.
+  screens), `#datos` (lanes diagram, the `iris-opens` moment), `#faq` (questions), `#stack` (12 real tool
+  icons, the last section), `footer.closing` (close and footer in one slab). Phone: `#funciones`, `#faq` and
+  `#stack` take two screens each.
 - **Kit scripts** load after hydration (`components/KitScripts.tsx`), so React never meets DOM it did not
   render.
 - **Icons** in `public/assets/icons/` come from `icons.mjs fetch ... --colour --out public/assets/icons`.
