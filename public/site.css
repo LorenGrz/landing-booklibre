@@ -21,6 +21,8 @@
 /* a tablet keeps the 2x2, each row on its screen: the panels take what the screen leaves */
 @media (min-width: 640px) and (max-width: 1023px) { #funciones .panel { --p-h: max(336px, calc(100svh - 560px)); } }
 @media (max-width: 639px) { #funciones .panel { --p-h: 120px; } }
+/* a phone: the second screen holds no heading, so its two panels take the room the heading takes on the first */
+@media (max-width: 639px) { #funciones .wrap > .grid .panel { --p-h: 180px; } }
 #funciones .dg { position: absolute; inset: 0; }
 
 /* the stack: twelve tools, six across from 1024, four on a tablet, two on a phone */
