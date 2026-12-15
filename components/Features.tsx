@@ -71,7 +71,7 @@ function SearchFragment() {
                 <BookGlyph />
               </span>
               <span className="ui-search__t">
-                <b>Ulises</b>, James Joyce
+                <b>Ulises</b>
               </span>
               <span className="ui-search__m">Inglés</span>
             </li>
@@ -80,7 +80,7 @@ function SearchFragment() {
                 <BookGlyph />
               </span>
               <span className="ui-search__t">
-                <b>Cien años de soledad</b>, Gabriel García Márquez
+                <b>Cien años de soledad</b>
               </span>
               <span className="ui-search__m">Español</span>
             </li>
@@ -89,7 +89,7 @@ function SearchFragment() {
                 <BookGlyph />
               </span>
               <span className="ui-search__t">
-                <b>El Quijote ilustrado</b>, Miguel de Cervantes
+                <b>El Quijote ilustrado</b>
               </span>
               <span className="ui-search__m">Español</span>
             </li>
@@ -123,8 +123,8 @@ function NotifyFragment() {
                 <BookGlyph />
               </span>
               <span className="ui-note__text">
-                <span className="ui-note__title">Ficciones está disponible</span>
-                <span className="ui-note__body">Jorge Luis Borges, literatura clásica</span>
+                <span className="ui-note__title">Ficciones</span>
+                <span className="ui-note__body">Jorge Luis Borges</span>
               </span>
               <span className="ui-btn ui-btn--sm ui-note__btn">Reservar</span>
             </li>

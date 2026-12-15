@@ -11,7 +11,7 @@ export default function Hero() {
         <div className="hero-text">
           <div className="hero__c">
             <span className="pill">
-              <span>Proyecto académico grupal</span>
+              <span>Proyecto grupal</span>
               <span className="muted">UNSAM</span>
             </span>
             <h1 id="hero-h">
