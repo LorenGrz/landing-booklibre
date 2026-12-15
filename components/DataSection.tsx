@@ -24,7 +24,7 @@ export default function DataSection() {
       <div className="wrap">
         <div className="grid fill">
           <div className="span-5 split-col">
-            <h2 id="datos-h">Persistencia en tres bases de datos</h2>
+            <h2 id="datos-h">Las tres bases de datos de BookLibre</h2>
             <p className="t-lead">
               PostgreSQL guarda usuarios y préstamos, MongoDB guarda el catálogo y Redis cachea el top de libros más
               populares.
@@ -32,7 +32,7 @@ export default function DataSection() {
             <p>Acceso con Spring Data JPA, Spring Data MongoDB y Spring Data Redis.</p>
           </div>
           <div className="frame frame--split frame--lit span-6 start-7">
-            <div className="dg" data-diagram={DATA_DIAGRAM} />
+            <div className="dg" data-diagram={DATA_DIAGRAM} data-dg-still="" />
           </div>
         </div>
       </div>

@@ -29,7 +29,12 @@ export default function Stack() {
             Docker Compose.
           </p>
         </div>
-        <div className="ic-grid ic-grid--mosaic stack-grid">
+        {/* the mosaic is the section's picture: one labelled image of the twelve real tool marks */}
+        <div
+          className="ic-grid ic-grid--mosaic stack-grid"
+          role="img"
+          aria-label={`Stack de BookLibre: ${TOOLS.map((tool) => tool.name).join(', ')}`}
+        >
           {TOOLS.map((tool) => (
             <div className="ic-cell" key={tool.name}>
               <span className="ic-tile ic-tile--40">
