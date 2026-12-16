@@ -41,9 +41,16 @@ The page was redesigned with the `design-taste-frontend` skill (tasteskill 2.5.1
   and its colours (`#181210` ground, `#251e1c` surface, `#ede0dc` ink, `#ba880f` gold) through
   `start.mjs brand`.
 - **Screens:** hero (the catalogue screenshot), `#libro` (the book page screenshot), `#funciones` (2x2, two
-  screens), `#datos` (lanes diagram, the `iris-opens` moment), `#faq` (questions), `#stack` (12 real tool
-  icons, the last section), `footer.closing` (close and footer in one slab). Phone: `#funciones`, `#faq` and
-  `#stack` take two screens each.
+  screens: filters, Mis préstamos and profile screenshots, plus the REST/GraphQL hub diagram), `#datos` (lanes
+  diagram, the `iris-opens` moment), `#faq` (questions), `#stack` (12 real tool icons, the last section),
+  `footer.closing` (close and footer in one slab). Phone: `#funciones`, `#faq` and `#stack` take two screens
+  each.
+- **Only the real app:** every picture of the app is a real screenshot; no HTML mocks of its UI (kit
+  fragments) and no claim the app's code does not back. The screenshots in `public/` are crops of
+  `docs/images/` in [LorenGrz/BookLibre](https://github.com/LorenGrz/BookLibre) (the app has no live
+  deploy): `screenshot-catalogo.png` (`1_catalogo.png`), `screenshot-filtros.png` (`1_catalogo.png`, the
+  filters), `screenshot-detalle.png` (`4_detalle_libro.png`), `screenshot-perfil.png` (`2_perfil.png`),
+  `screenshot-prestamos.png` (`3_prestamos.png`). Diagram labels name only the app's real stack.
 - **Kit scripts** load after hydration (`components/KitScripts.tsx`), so React never meets DOM it did not
   render.
 - **Icons** in `public/assets/icons/` come from `icons.mjs fetch ... --colour --out public/assets/icons`.

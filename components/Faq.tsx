@@ -10,7 +10,7 @@ const QUESTIONS = [
   },
   {
     q: '¿Puedo prestar mis propios libros?',
-    a: 'Sí. BookLibre lleva el registro de a quién le prestaste cada uno.',
+    a: 'Sí, con perfil de publicador. En Mis préstamos ves a quién le prestaste cada uno.',
   },
   {
     q: '¿Las reseñas de los libros las escriben otros lectores?',

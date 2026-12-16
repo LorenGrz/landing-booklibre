@@ -19,10 +19,6 @@ const CSS = [
   'assets/backgrounds/backgrounds.css',
   'assets/layout/layout.css',
   'assets/icons/icon.css',
-  'assets/ui/base.css',
-  'assets/ui/search/fragment.css',
-  'assets/ui/notify/fragment.css',
-  'assets/ui/toggles/fragment.css',
   'assets/diagrams/diagram.css',
 ];
 
