@@ -77,6 +77,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="es" data-type="software" data-radius="soft" data-ground="sky" data-buttons="tonal" data-motion="">
       <head>
+        {/* The kit adds a pause button to every looping card and diagram; Loren asked for none. */}
+        <style>{'.loop-pause{display:none!important}'}</style>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
