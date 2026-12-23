@@ -15,58 +15,30 @@ Sitio estático de portfolio para [BookLibre](https://github.com/LorenGrz/BookLi
 
 ## Stack
 
-- Next.js 16 (App Router, `output: 'export'`), React 19, TypeScript. npm, Node 22 (as in `deploy.yml`).
-- No Tailwind: the styles are the taste kit (`public/assets/`, tasteskill 2.5.1) plus `public/site.css`.
-- `basePath` is `/landing-booklibre` only under GitHub Actions; every asset URL goes through `asset()` in
-  `lib/site.ts`, since static export does not prefix plain `<link>`, `<script>` or `<img>` URLs.
+- Next.js 16 (App Router, `output: 'export'`), React 19, TypeScript, Tailwind CSS 3. npm, Node 22 (as in
+  `deploy.yml`). `basePath` is `/landing-booklibre` only under GitHub Actions; files under `public/` are prefixed
+  by hand with `BASE` from `lib/base.ts`.
 
 ## Commands
 
 - `npm run dev`: local dev server.
 - `npm run build`: the static export in `out/` (what CI builds and deploys).
 
-## Design (taste skill)
+## Design (2026-12-22)
 
-The page was redesigned with the `design-taste-frontend` skill (tasteskill 2.5.1). Kind: software.
+Rehecha a pedido de Loren con el molde de `landing-anotadortruco`, bien sencilla (reemplaza el rediseño taste
+del 2026-12-15, que "no tenía sentido"):
 
-- **Map:** `app/layout.tsx` (head: kit CSS, the brand `:root` block, the entrance and moment guards),
-  `app/page.tsx` (the screens in order), one component per section in `components/`, page CSS in
-  `public/site.css`, kit files in `public/assets/` (unchanged copies: never edit them, the gate fails
-  `kit-edited`).
-- **Deal:** hero `centred`, nav `nav-centre`, close `close-word`, footer `footer-statement`, rhythm `space`
-  (`#datos` takes `ground-surface` for its moment), buttons `tonal`, lit ground `sky`, effect `silk-folds` in
-  the hero window, card ground `fluted-glass`, moment `iris-opens` in `#datos`, type `mona` (Mona Sans +
-  Geist Mono).
-- **Brand:** the app's logo (Material Symbols `auto_stories`, inline SVG in `components/Logo.tsx`), its name
-  and its colours (`#181210` ground, `#251e1c` surface, `#ede0dc` ink, `#ba880f` gold) through
-  `start.mjs brand`.
-- **Screens:** hero (the catalogue screenshot), `#libro` (the book page screenshot), `#funciones` (2x2, two
-  screens: filters, Mis préstamos and profile screenshots, plus the REST/GraphQL hub diagram), `#datos` (lanes
-  diagram, the `iris-opens` moment), `#faq` (questions), `#stack` (12 real tool icons, the last section),
-  `footer.closing` (close and footer in one slab). Phone: `#funciones`, `#faq` and `#stack` take two screens
-  each.
-- **Only the real app:** every picture of the app is a real screenshot; no HTML mocks of its UI (kit
-  fragments) and no claim the app's code does not back. The screenshots in `public/` are crops of
-  `docs/images/` in [LorenGrz/BookLibre](https://github.com/LorenGrz/BookLibre) (the app has no live
-  deploy): `screenshot-catalogo.png` (`1_catalogo.png`), `screenshot-filtros.png` (`1_catalogo.png`, the
-  filters), `screenshot-detalle.png` (`4_detalle_libro.png`), `screenshot-perfil.png` (`2_perfil.png`),
-  `screenshot-prestamos.png` (`3_prestamos.png`). Diagram labels name only the app's real stack.
-- **Kit scripts** load after hydration (`components/KitScripts.tsx`), so React never meets DOM it did not
-  render.
-- **Icons** in `public/assets/icons/` come from `icons.mjs fetch ... --colour --out public/assets/icons`.
-
-### Rerun the gate
-
-From the repo root, with Node 22 and Chrome (the skill at `<skill>`):
-
-```bash
-npm run build
-node <skill>/scripts/gate.mjs --start out/index.html --root out --kind software --category "plataforma de préstamo de libros" --primary "Ver el código"   # once per build; add --new for a new one
-node <skill>/scripts/gate.mjs out/index.html
-```
-
-Rebuild before every run. Waivers live in `.taste-skill/waivers.json`; `.taste-skill/` and `shots/` are
-not committed.
+- `app/page.tsx`: header, hero (captura del catálogo), "Un préstamo en 3 pasos" (la ficha), "Lo que trae
+  BookLibre" (4 tarjetas + los filtros), "Capturas de BookLibre" (préstamos y perfil), cierre y footer. Cada
+  sección mide una pantalla (`.section` con `--h`/`--hm` en `app/globals.css`).
+- Paleta y tipo de la app: el tema oscuro de BookLibre en `tailwind.config.ts` y `globals.css` (fondo
+  `#181210`, superficie `#251e1c`, dorado `#ba880f`/`#f7bd48`), Inter por `next/font`.
+- `components/Shot.tsx`: una captura real de la app en un marco de ventana. Todas las imágenes de la app son
+  capturas reales en `public/screenshot-*.png` (la app no tiene deploy en vivo).
+- Solo la capa de movimiento del kit taste (`public/assets/motion/`, copia sin tocar), cargada por
+  `components/KitMotion.tsx` después de la hidratación. Sin diagramas, stack ni efectos.
+- Cada texto sale del código de [LorenGrz/BookLibre](https://github.com/LorenGrz/BookLibre).
 
 ## Workflow contract
 
