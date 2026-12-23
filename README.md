@@ -7,7 +7,7 @@ No tiene servidor ni llamadas a API propias. Todo el contenido son capturas real
 ## Stack
 
 - Next.js 16 (App Router, `output: 'export'`)
-- Estilos: el kit del skill de diseño taste (`public/assets/`) y `public/site.css` (sin Tailwind)
+- Tailwind CSS
 - TypeScript
 
 ## Desarrollo local
