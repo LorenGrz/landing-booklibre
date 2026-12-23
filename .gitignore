@@ -5,3 +5,4 @@ out/
 # taste skill work files (screenshots, chrome profile)
 .taste-skill/
 shots/
+*.tsbuildinfo
